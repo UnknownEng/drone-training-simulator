@@ -80,6 +80,7 @@ A demo key is valid for **2 days from activation** and is tied to the one comput
 | Tab | ground-station panel |
 | G | tuning graph |
 | F1 | all controls |
+| B | on-screen controls bar (shows your gamepad or transmitter controls when one is connected) |
 | Esc | pause / menu |
 
 Gamepads and RC transmitters work as on the real aircraft; calibrate them under **Controller setup**.
